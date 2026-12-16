@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Discover thoughtful finds, everyday essentials, and great deals at ShopEasy.">
+  <title>ShopEasy — Find your everyday favorites</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner page-width">
+      <a class="brand" href="#home" aria-label="ShopEasy home">
+        <span class="brand-mark"><svg aria-hidden="true"><use href="assets/icons/icons.svg#bag"></use></svg></span>
+        <span>Shop<span>Easy</span></span>
+      </a>
+
+      <button class="menu-toggle icon-button" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <svg aria-hidden="true"><use href="assets/icons/icons.svg#menu"></use></svg>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#products">Shop</a>
+        <a class="nav-link" href="#categories">Categories</a>
+        <a class="nav-link" href="#deals">Deals</a>
+        <a class="nav-link" href="#about">About Us</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <a class="nav-link account-nav-link" href="#account">My account</a>
+      </nav>
+
+      <div class="header-tools">
+        <form class="search-form" role="search">
+          <svg aria-hidden="true"><use href="assets/icons/icons.svg#search"></use></svg>
+          <input type="search" id="product-search" placeholder="Search products..." aria-label="Search products">
+          <kbd>/</kbd>
+        </form>
+        <button class="icon-button account-button" type="button" aria-label="Open your account" title="Your account">
+          <svg aria-hidden="true"><use href="assets/icons/icons.svg#user"></use></svg>
+        </button>
+        <button class="icon-button header-wishlist" type="button" aria-label="Open your wishlist" title="Your wishlist">
+          <svg aria-hidden="true"><use href="assets/icons/icons.svg#heart"></use></svg>
+          <span class="tool-count wishlist-count" aria-live="polite">0</span>
+        </button>
+        <button class="icon-button cart-button" type="button" aria-label="Open shopping cart" title="Shopping cart">
+          <svg aria-hidden="true"><use href="assets/icons/icons.svg#cart"></use></svg>
+          <span class="tool-count cart-count" aria-live="polite">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="storefront-view" id="storefront-view">
+    <section class="hero-section" id="home">
+      <div class="hero-inner page-width">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> NEW ARRIVALS <span class="eyebrow-line"></span></div>
+          <h1>Shop More,<br>Save More Only<br>at <span>ShopEasy.</span></h1>
+          <p class="hero-description">Discover the latest trends and everyday essentials — all in one place. A little something for everyone, at prices you’ll love.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#products">Shop Now <svg aria-hidden="true"><use href="assets/icons/icons.svg#arrow-right"></use></svg></a>
+            <a class="button button-secondary" href="#deals"><svg aria-hidden="true"><use href="assets/icons/icons.svg#tag"></use></svg> Explore Deals</a>
+          </div>
+          <div class="hero-promises" aria-label="Shopping benefits">
+            <span><svg aria-hidden="true"><use href="assets/icons/icons.svg#shield"></use></svg> Payment backend needed</span>
+            <i></i>
+            <span><svg aria-hidden="true"><use href="assets/icons/icons.svg#truck"></use></svg> Shipping estimate</span>
+            <i></i>
+            <span><svg aria-hidden="true"><use href="assets/icons/icons.svg#refresh"></use></svg> Store policy required</span>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Laptop displaying a ShopEasy storefront with a smartphone">
+          <div class="hero-blob"></div>
+          <div class="hero-sparkle sparkle-one">✦</div>
+          <div class="hero-sparkle sparkle-two">✦</div>
+          <div class="discount-sticker"><strong>DEMO</strong><b>40%</b><span>PREVIEW</span></div>
+          <div class="plant-pot"><img src="assets/images/plant.jpg" alt="" aria-hidden="true"></div>
+          <div class="laptop">
+            <div class="laptop-screen">
+              <img src="assets/images/laptop.jpg" alt="Laptop and accessories on a desk">
+              <div class="screen-overlay">
+                <span class="screen-logo"><svg aria-hidden="true"><use href="assets/icons/icons.svg#bag"></use></svg> ShopEasy</span>
+                <span class="screen-copy">Good finds.<br>Great prices.</span>
+                <span class="screen-cta">Explore now <b>→</b></span>
+              </div>
+            </div>
+            <div class="laptop-base"></div>
+          </div>
+          <div class="phone">
+            <div class="phone-camera"></div>
+            <div class="phone-screen">
+              <div class="phone-top"><span>9:41</span><span>●●● ▰</span></div>
+              <div class="phone-brand"><span class="mini-bag"><svg aria-hidden="true"><use href="assets/icons/icons.svg#bag"></use></svg></span><b>ShopEasy</b><svg aria-hidden="true"><use href="assets/icons/icons.svg#menu"></use></svg></div>
+              <div class="phone-greeting">Find your<br><strong>next favorite.</strong></div>
+              <div class="phone-product"><img src="assets/images/watch.jpg" alt="Smart watch"><span><b>Smart Watch</b><small>$199.99</small></span><span class="phone-heart">♡</span></div>
+              <div class="phone-tabs"><span>⌂</span><span>♡</span><span>▣</span><span>♙</span></div>
+            </div>
+          </div>
+          <div class="float-rating"><span aria-hidden="true">★★★★★</span><b>Sample</b><small>Illustrative ratings</small></div>
+        </div>
+      </div>
+      <div class="hero-bottom-shape"></div>
+    </section>
+
+    <section class="promo-banner page-width" aria-label="ShopEasy promotions">
+      <div class="promo-icon"><svg aria-hidden="true"><use href="assets/icons/icons.svg#tag"></use></svg></div>
+      <div><span class="section-kicker">A LITTLE EXTRA FOR YOU</span><h2>Good finds, better prices.</h2><p>Sample markdowns only; verify availability and pricing with the retailer.</p></div>
+      <button class="button button-primary promo-button" type="button" data-collection="deals">Shop the deals <svg aria-hidden="true"><use href="assets/icons/icons.svg#arrow-right"></use></svg></button>
+    </section>
+
+    <section class="spotlight-section page-width" aria-label="Featured collections">
+      <a class="spotlight-card spotlight-trending" href="#products" data-collection-link="trending"><span class="section-kicker">WHAT'S GETTING NOTICED</span><b>Trending now</b><span>Explore popular picks <svg aria-hidden="true"><use href="assets/icons/icons.svg#arrow-right"></use></svg></span></a>
+      <a class="spotlight-card spotlight-bestsellers" href="#products" data-collection-link="best-sellers"><span class="section-kicker">SHOPPER FAVORITES</span><b>Best-selling picks</b><span>Browse best sellers <svg aria-hidden="true"><use href="assets/icons/icons.svg#arrow-right"></use></svg></span></a>
+      <a class="spotlight-card spotlight-new" href="#products" data-collection-link="new-arrivals"><span class="section-kicker">JUST ADDED</span><b>New arrivals</b><span>See what's new <svg aria-hidden="true"><use href="assets/icons/icons.svg#arrow-right"></use></svg></span></a>
+    </section>
+
+    <section class="flash-sale-section page-width" aria-labelledby="flash-sale-title">
+      <div class="flash-sale-copy"><span class="section-kicker">STOREFRONT UI PREVIEW · NOT A LIVE PROMOTION</span><h2 id="flash-sale-title">Flash sale preview</h2><p>Countdown is illustrative only. Sale availability and pricing must be confirmed by a connected store service.</p><button class="button button-primary flash-sale-button" type="button" data-collection="deals">Explore marked offers <svg aria-hidden="true"><use href="assets/icons/icons.svg#arrow-right"></use></svg></button></div>
+      <div class="flash-countdown" aria-label="Illustrative demo countdown"><span class="countdown-unit"><b data-countdown-hours>00</b><small>Hours</small></span><i>:</i><span class="countdown-unit"><b data-countdown-minutes>00</b><small>Minutes</small></span><i>:</i><span class="countdown-unit"><b data-countdown-seconds>00</b><small>Seconds</small></span></div>
+    </section>
+
+    <section class="categories-section section-space" id="categories">
+      <div class="page-width">
+        <div class="section-heading">
+          <div><span class="section-kicker">A LITTLE BIT OF EVERYTHING</span><h2>Shop by category</h2><p>Find exactly what you’re looking for.</p></div>
+          <a class="text-link" href="#products">Explore all <svg aria-hidden="true"><use href="assets/icons/icons.svg#arrow-right"></use></svg></a>
+        </div>
+        <div class="category-grid">
+          <button class="category-card category-blue" type="button" data-category="electronics"><span class="category-icon"><svg aria-hidden="true"><use href="assets/icons/icons.svg#monitor"></use></svg></span><b>Electronics</b><small>Explore collection <span>↗</span></small></button>
+          <button class="category-card category-pink" type="button" data-category="fashion"><span class="category-icon"><svg aria-hidden="true"><use href="assets/icons/icons.svg#shirt"></use></svg></span><b>Fashion</b><small>Explore collection <span>↗</span></small></button>
+          <button class="category-card category-orange" type="button" data-category="home"><span class="category-icon"><svg aria-hidden="true"><use href="assets/icons/icons.svg#home"></use></svg></span><b>Home &amp; Living</b><small>Explore collection <span>↗</span></small></button>
+          <button class="category-card category-slate" type="button" data-category="all"><span class="category-icon"><svg aria-hidden="true"><use href="assets/icons/icons.svg#grid"></use></svg></span><b>All products</b><small>Explore collection <span>↗</span></small></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="services-strip" id="about">
+      <div class="page-width services-grid">
+        <div class="service-item"><span class="service-icon"><svg aria-hidden="true"><use href="assets/icons/icons.svg#truck"></use></svg></span><span><b>Shipping estimate</b><small>Local preview: free over $50</small></span></div>
+        <div class="service-item"><span class="service-icon"><svg aria-hidden="true"><use href="assets/icons/icons.svg#headphones"></use></svg></span><span><b>Customer support</b><small>Support service not connected</small></span></div>
+        <div class="service-item"><span class="service-icon"><svg aria-hidden="true"><use href="assets/icons/icons.svg#shield"></use></svg></span><span><b>Payment gateway</b><small>Not connected in this preview</small></span></div>
+        <div class="service-item"><span class="service-icon"><svg aria-hidden="true"><use href="assets/icons/icons.svg#tag"></use></svg></span><span><b>Sample pricing</b><small>Confirm with the retailer</small></span></div>
+      </div>
+    </section>
+
+    <section class="products-section section-space" id="products">
+      <div class="page-width">
+        <div class="section-heading product-heading">
+        <div><span class="section-kicker">SHOP EASY CATALOG PREVIEW</span><h2 id="product-section-title">Featured products</h2><p>Product prices, ratings, and collection labels are sample data for this frontend preview.</p></div>
+          <a class="text-link view-all" href="#products">View all products <svg aria-hidden="true"><use href="assets/icons/icons.svg#arrow-right"></use></svg></a>
+        </div>
+        <div class="product-toolbar">
+          <div class="product-tabs" role="group" aria-label="Filter products by category">
+            <button type="button" class="product-tab active" data-category="all">All products</button>
+            <button type="button" class="product-tab" data-category="electronics">Electronics</button>
+            <button type="button" class="product-tab" data-category="fashion">Fashion</button>
+            <button type="button" class="product-tab" data-category="home">Home</button>
+          </div>
+          <div class="collection-tabs" role="group" aria-label="Browse product collections">
+            <button type="button" class="collection-tab active" data-collection="all">Everything</button>
+            <button type="button" class="collection-tab" data-collection="trending">Trending</button>
+            <button type="button" class="collection-tab" data-collection="best-sellers">Best sellers</button>
+            <button type="button" class="collection-tab" data-collection="new-arrivals">New arrivals</button>
+            <button type="button" class="collection-tab" data-collection="deals">Deals</button>
+          </div>
+          <span class="result-label" aria-live="polite"></span>
+        </div>
+        <div class="advanced-filters" aria-label="Additional product filters">
+          <label>Min price <span>$</span><input id="min-price" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0"></label>
+          <label>Max price <span>$</span><input id="max-price" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Any"></label>
+          <label>Rating <select id="minimum-rating"><option value="0">Any rating</option><option value="4">4+ stars</option><option value="4.5">4.5+ stars</option></select></label>
+          <label>Sort by <select id="sort-products"><option value="featured">Featured</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option><option value="newest">Newest first</option></select></label>
+        </div>
+        <div class="product-grid">
+          <article class="product-card" data-product-id="watch" data-category="electronics" data-collections="trending best-sellers deals">
+            <div class="product-image-wrap"><img class="product-image" src="assets/images/watch.jpg" alt="Smart Watch Series 8 with a dark strap" loading="lazy"><span class="product-badge badge-blue">Best seller</span><button class="wishlist-button" type="button" aria-label="Add Smart Watch Series 8 to wishlist" aria-pressed="false"><svg aria-hidden="true"><use href="assets/icons/icons.svg#heart"></use></svg></button></div>
+            <div class="product-info"><span class="product-category">ELECTRONICS</span><h3>Smart Watch Series 8</h3><div class="product-rating"><span>★★★★★</span><b>4.8</b><small>(128 reviews)</small></div><div class="product-bottom"><div class="price"><strong>$199.99</strong><del>$249.99</del></div><button class="add-cart-button" type="button" aria-label="Add Smart Watch Series 8 to cart"><svg aria-hidden="true"><use href="assets/icons/icons.svg#cart"></use></svg><span>Add to cart</span></button></div><button class="product-details-button" type="button">View product details</button></div>
+          </article>
+          <article class="product-card" data-product-id="earbuds" data-category="electronics" data-collections="trending deals">
+            <div class="product-image-wrap"><img class="product-image" src="assets/images/earbuds.jpg" alt="Wireless earbuds with charging case" loading="lazy"><span class="product-badge badge-green">20% off</span><button class="wishlist-button" type="button" aria-label="Add Wireless Earbuds to wishlist" aria-pressed="false"><svg aria-hidden="true"><use href="assets/icons/icons.svg#heart"></use></svg></button></div>
+            <div class="product-info"><span class="product-category">ELECTRONICS</span><h3>Wireless Earbuds</h3><div class="product-rating"><span>★★★★★</span><b>4.6</b><small>(96 reviews)</small></div><div class="product-bottom"><div class="price"><strong>$59.99</strong><del>$74.99</del></div><button class="add-cart-button" type="button" aria-label="Add Wireless Earbuds to cart"><svg aria-hidden="true"><use href="assets/icons/icons.svg#cart"></use></svg><span>Add to cart</span></button></div><button class="product-details-button" type="button">View product details</button></div>
+          </article>
+          <article class="product-card" data-product-id="backpack" data-category="fashion" data-collections="best-sellers">
+            <div class="product-image-wrap"><img class="product-image" src="assets/images/backpack.jpg" alt="Durable everyday laptop backpack" loading="lazy"><span class="product-badge badge-orange">Popular</span><button class="wishlist-button" type="button" aria-label="Add Laptop Backpack to wishlist" aria-pressed="false"><svg aria-hidden="true"><use href="assets/icons/icons.svg#heart"></use></svg></button></div>
+            <div class="product-info"><span class="product-category">FASHION</span><h3>Laptop Backpack</h3><div class="product-rating"><span>★★★★★</span><b>4.7</b><small>(74 reviews)</small></div><div class="product-bottom"><div class="price"><strong>$39.99</strong><del>$49.99</del></div><button class="add-cart-button" type="button" aria-label="Add Laptop Backpack to cart"><svg aria-hidden="true"><use href="assets/icons/icons.svg#cart"></use></svg><span>Add to cart</span></button></div><button class="product-details-button" type="button">View product details</button></div>
+          </article>
+          <article class="product-card" data-product-id="camera" data-category="electronics" data-collections="new-arrivals">
+            <div class="product-image-wrap"><img class="product-image" src="assets/images/camera.jpg" alt="Canon DSLR camera ready for a photo shoot" loading="lazy"><span class="product-badge badge-purple">Just arrived</span><button class="wishlist-button" type="button" aria-label="Add Canon DSLR Camera to wishlist" aria-pressed="false"><svg aria-hidden="true"><use href="assets/icons/icons.svg#heart"></use></svg></button></div>
+            <div class="product-info"><span class="product-category">ELECTRONICS</span><h3>Canon DSLR Camera</h3><div class="product-rating"><span>★★★★★</span><b>4.9</b><small>(52 reviews)</small></div><div class="product-bottom"><div class="price"><strong>$499.99</strong><del>$599.99</del></div><button class="add-cart-button" type="button" aria-label="Add Canon DSLR Camera to cart"><svg aria-hidden="true"><use href="assets/icons/icons.svg#cart"></use></svg><span>Add to cart</span></button></div><button class="product-details-button" type="button">View product details</button></div>
+          </article>
+          <article class="product-card" data-product-id="plant" data-category="home" data-collections="new-arrivals">
+            <div class="product-image-wrap"><img class="product-image" src="assets/images/plant.jpg" alt="Leafy indoor plant in a bright room" loading="lazy"><span class="product-badge badge-green">New arrival</span><button class="wishlist-button" type="button" aria-label="Add Indoor Plant to wishlist" aria-pressed="false"><svg aria-hidden="true"><use href="assets/icons/icons.svg#heart"></use></svg></button></div>
+            <div class="product-info"><span class="product-category">HOME &amp; LIVING</span><h3>Indoor Plant</h3><div class="product-rating"><span>★★★★★</span><b>4.7</b><small>(36 reviews)</small></div><div class="product-bottom"><div class="price"><strong>$24.99</strong><del>$29.99</del></div><button class="add-cart-button" type="button" aria-label="Add Indoor Plant to cart"><svg aria-hidden="true"><use href="assets/icons/icons.svg#cart"></use></svg><span>Add to cart</span></button></div><button class="product-details-button" type="button">View product details</button></div>
+          </article>
+        </div>
+        <div class="no-results" hidden><span>No products found</span><p>Try a different search or category.</p><button class="button button-secondary clear-filters" type="button">Clear filters</button></div>
+      </div>
+    </section>
+
+    <section class="reviews-section section-space" aria-labelledby="reviews-title">
+      <div class="page-width">
+        <div class="section-heading"><div><span class="section-kicker">KIND WORDS, GOOD FINDS</span><h2 id="reviews-title">A little love from shoppers</h2><p>Sample testimonials for this frontend preview.</p></div></div>
+        <div class="review-grid">
+          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“The whole experience felt simple, from browsing to finding exactly what I needed.”</blockquote><div class="review-author"><span class="review-avatar">JM</span><span><b>Jordan M.</b><small>ShopEasy preview</small></span></div></article>
+          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Great picks, clear prices, and a lovely little plant to brighten my desk.”</blockquote><div class="review-author"><span class="review-avatar">AL</span><span><b>Alex L.</b><small>ShopEasy preview</small></span></div></article>
+          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“I could find the essentials quickly and keep my favorites in one place.”</blockquote><div class="review-author"><span class="review-avatar">SK</span><span><b>Sam K.</b><small>ShopEasy preview</small></span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter-section" id="deals">
+      <div class="page-width newsletter-content"><div><span class="section-kicker">THE GOOD STUFF, FIRST</span><h2>A little joy in your inbox.</h2><p>Join our mailing list for product updates and special offers.</p></div><form class="newsletter-form"><label class="sr-only" for="newsletter-email">Your email address</label><input id="newsletter-email" type="email" placeholder="Enter your email address" required><button class="button button-primary" type="submit">Join the list <svg aria-hidden="true"><use href="assets/icons/icons.svg#arrow-right"></use></svg></button><p class="newsletter-feedback" aria-live="polite"></p></form></div>
+    </section>
+    </div>
+
+    <section class="app-page product-page" id="product-page" hidden aria-labelledby="detail-title">
+      <div class="page-width">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="#home" data-navigate="home">Home</a><span>/</span><a href="#products" data-navigate="home">Shop</a><span>/</span><span id="detail-breadcrumb">Product</span></nav>
+        <div class="product-detail-layout">
+          <div class="detail-gallery">
+            <img class="detail-main-image" id="detail-main-image" src="assets/images/watch.jpg" alt="">
+            <div class="detail-thumbnails" id="detail-thumbnails" aria-label="Product image thumbnails"></div>
+            <p class="gallery-note">This preview includes one photo per catalog item. Add verified product imagery to the catalog for a multi-image gallery.</p>
+          </div>
+          <div class="detail-copy">
+            <span class="section-kicker detail-category"></span>
+            <h1 id="detail-title"></h1>
+            <div class="detail-rating"></div>
+            <div class="detail-price"></div>
+            <p class="detail-description"></p>
+            <p class="variant-note">Color and size variants are not supplied in this sample catalog.</p>
+            <div class="detail-quantity"><span>Quantity</span><div class="quantity-control"><button type="button" data-detail-quantity="-1" aria-label="Decrease quantity">−</button><span id="detail-quantity">1</span><button type="button" data-detail-quantity="1" aria-label="Increase quantity">+</button></div></div>
+            <div class="detail-actions"><button class="button button-primary detail-add-button" type="button">Add to cart</button><button class="button button-secondary detail-buy-button" type="button">Buy now</button><button class="button button-secondary detail-wishlist-button" type="button">Save to wishlist</button></div>
+            <p class="backend-note">Catalog prices, stock, specifications, and ratings are preview data. Confirm these with a backend before taking orders.</p>
+          </div>
+        </div>
+        <section class="related-products" aria-labelledby="related-products-title"><div class="section-heading"><div><span class="section-kicker">MORE GOOD FINDS</span><h2 id="related-products-title">Related products</h2></div></div><div class="related-product-grid" id="related-product-grid"></div></section>
+      </div>
+    </section>
+
+    <section class="app-page cart-page" id="cart" hidden aria-labelledby="cart-page-title">
+      <div class="page-width">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="#home" data-navigate="home">Home</a><span>/</span><span>Shopping cart</span></nav>
+        <div class="page-heading"><span class="section-kicker">YOUR SHOPPING BAG</span><h1 id="cart-page-title">Shopping cart</h1><p>Review items and quantities before checkout.</p></div>
+        <div class="cart-page-layout"><div id="cart-page-items"></div><aside class="page-order-summary"><h2>Order summary</h2><div class="summary-row"><span>Subtotal</span><strong id="cart-page-subtotal">$0.00</strong></div><div class="summary-row"><span>Shipping</span><strong id="cart-page-shipping">Not configured</strong></div><div class="summary-row"><span>Tax</span><strong>Not configured</strong></div><div class="summary-row summary-total"><span>Order total</span><strong id="cart-page-total">$0.00</strong></div><p class="estimate-note">Shipping and tax are not configured. The order total includes product prices only.</p><button class="button button-primary cart-checkout-button" type="button">Continue to checkout</button><a class="text-link" href="#products" data-navigate="home">Continue shopping</a></aside></div>
+      </div>
+    </section>
+
+    <section class="app-page wishlist-page" id="wishlist" hidden aria-labelledby="wishlist-page-title">
+      <div class="page-width">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="#home" data-navigate="home">Home</a><span>/</span><span>Wishlist</span></nav>
+        <div class="page-heading"><span class="section-kicker">YOUR SAVED FINDS</span><h1 id="wishlist-page-title">My wishlist</h1><p>Your saved items stay in this browser.</p></div>
+        <div class="wishlist-page-grid" id="wishlist-page-items"></div>
+      </div>
+    </section>
+
+    <section class="app-page checkout-page" id="checkout-page" hidden aria-labelledby="checkout-title">
+      <div class="page-width">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="#home" data-navigate="home">Home</a><span>/</span><a href="#cart" data-navigate="cart">Shopping cart</a><span>/</span><span>Checkout</span></nav>
+        <div class="page-heading"><span class="section-kicker">DEMO CHECKOUT · NO PAYMENT PROCESSING</span><h1 id="checkout-title">Delivery details</h1><p>Use this frontend preview to test checkout form validation and order summaries.</p></div>
+        <div class="checkout-layout">
+          <form class="checkout-form" id="checkout-form">
+            <h2>Contact information</h2>
+            <div class="checkout-fields"><label>Full name<input name="name" autocomplete="name" required minlength="2"></label><label>Email address<input name="email" type="email" autocomplete="email" required></label><label>Phone number<input name="phone" type="tel" autocomplete="tel" required minlength="7"></label><label class="field-wide">Shipping address<input name="address" autocomplete="street-address" required></label><label>City<input name="city" autocomplete="address-level2" required></label><label>Postal code<input name="postalCode" autocomplete="postal-code" required></label><label class="field-wide">Payment method<select name="paymentMethod" required><option>Cash on Delivery</option><option>Easypaisa</option><option>JazzCash</option><option>Bank Transfer</option></select></label></div>
+            <p class="backend-note">Order totals and stock are validated by the ShopEasy database. No payment is collected or marked paid; connect and verify a payment provider before accepting online payments.</p>
+            <button class="button button-primary place-order-button" type="submit">Place order</button><p class="checkout-feedback" aria-live="polite"></p>
+          </form>
+          <aside class="page-order-summary"><h2>Order summary</h2><div id="checkout-items"></div><div class="summary-row"><span>Subtotal</span><strong id="checkout-subtotal">$0.00</strong></div><div class="summary-row"><span>Shipping</span><strong id="checkout-shipping">Not configured</strong></div><div class="summary-row summary-total"><span>Order total</span><strong id="checkout-total">$0.00</strong></div><p class="estimate-note">Shipping and tax have not been configured. Payment remains pending until verified.</p></aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="app-page order-success-page" id="order-success-page" hidden aria-labelledby="order-success-title">
+      <div class="page-width success-card"><span class="success-mark" aria-hidden="true">✓</span><span class="section-kicker">ORDER RECEIVED</span><h1 id="order-success-title">Order placed</h1><p class="order-confirmation-copy"></p><p>Payment is pending. ShopEasy has not collected or verified a payment.</p><div class="success-actions"><button class="button button-primary" type="button" data-navigate="dashboard">View order history</button><button class="button button-secondary" type="button" data-navigate="home">Continue shopping</button></div></div>
+    </section>
+
+    <section class="app-page dashboard-page" id="dashboard" hidden aria-labelledby="dashboard-title">
+      <div class="page-width">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="#home" data-navigate="home">Home</a><span>/</span><span>Account dashboard</span></nav>
+        <div class="page-heading"><span class="section-kicker">YOUR SHOP EASY ACCOUNT</span><h1 id="dashboard-title">Your account</h1><p>Review your profile and database-backed order history.</p></div>
+        <div class="dashboard-tabs" role="tablist" aria-label="Account dashboard sections"><button type="button" class="dashboard-tab active" role="tab" aria-selected="true" data-dashboard-view="profile">Profile</button><button type="button" class="dashboard-tab" role="tab" aria-selected="false" data-dashboard-view="orders">My orders</button><button type="button" class="dashboard-tab" role="tab" aria-selected="false" data-dashboard-view="wishlist">Wishlist</button><button type="button" class="dashboard-tab" role="tab" aria-selected="false" data-dashboard-view="settings">Account settings</button></div>
+        <section class="dashboard-panel" data-dashboard-panel="profile"><form id="profile-form" class="profile-form"><h2>Profile information</h2><p>Demo-only profile details. Do not enter sensitive personal information.</p><label>Full name<input name="name" autocomplete="name"></label><label>Email address<input name="email" type="email" autocomplete="email"></label><label>Phone number<input name="phone" type="tel" autocomplete="tel"></label><button class="button button-primary" type="submit">Save local profile</button><p class="profile-feedback" aria-live="polite"></p></form></section>
+        <section class="dashboard-panel" data-dashboard-panel="orders" hidden><div class="dashboard-panel-heading"><h2>Order history</h2><p>Current status and shipping updates from ShopEasy.</p></div><div id="dashboard-orders"></div></section>
+        <section class="dashboard-panel" data-dashboard-panel="wishlist" hidden><div class="dashboard-panel-heading"><h2>Saved products</h2><p>Manage items you have saved in this browser.</p></div><button class="button button-secondary" type="button" data-navigate="wishlist">Open full wishlist</button></section>
+        <section class="dashboard-panel" data-dashboard-panel="settings" hidden><h2>Account settings</h2><p>Sign out of your ShopEasy account on this browser.</p><button class="button button-secondary" type="button" data-customer-logout>Sign out</button></section>
+      </div>
+    </section>
+
+    <section class="app-page admin-login-page" id="admin-login" hidden aria-labelledby="admin-login-title">
+      <div class="page-width">
+        <div class="admin-login-card">
+          <span class="section-kicker">SHOP EASY ADMINISTRATION</span><h1 id="admin-login-title">Administrator sign in</h1>
+          <p>Use an administrator account created on the ShopEasy server. Customer accounts cannot access admin tools.</p>
+          <form id="admin-login-form" class="account-form"><label for="admin-email">Admin email</label><input id="admin-email" name="email" type="email" autocomplete="username" required><label for="admin-password">Password</label><input id="admin-password" name="password" type="password" autocomplete="current-password" required minlength="12"><button class="button button-primary" type="submit">Sign in securely</button><p class="form-feedback" aria-live="polite"></p></form>
+          <a class="text-link" href="#home" data-navigate="home">Return to ShopEasy</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="app-page admin-page" id="admin" hidden aria-labelledby="admin-title">
+      <div class="admin-shell">
+        <aside class="admin-sidebar" aria-label="Admin navigation">
+          <a class="admin-brand" href="#admin"><span class="brand-mark"><svg aria-hidden="true"><use href="assets/icons/icons.svg#bag"></use></svg></span>ShopEasy <small>ADMIN</small></a>
+          <nav class="admin-nav">
+            <button class="active" type="button" data-admin-view="overview">Dashboard</button><button type="button" data-admin-view="analytics">Analytics</button>
+            <button type="button" data-admin-view="customers">Customers</button><button type="button" data-admin-view="orders">Orders</button>
+            <button type="button" data-admin-view="payments">Payments</button><button type="button" data-admin-view="products">Products</button>
+            <button type="button" data-admin-view="categories">Categories</button><button type="button" data-admin-view="inventory">Inventory</button>
+            <button type="button" data-admin-view="notifications">Notifications <span id="admin-notification-count" class="notification-count">0</span></button>
+            <button type="button" data-admin-view="settings">Settings</button>
+          </nav>
+          <button type="button" class="admin-logout" data-admin-logout>Sign out</button>
+        </aside>
+        <div class="admin-main">
+          <header class="admin-topbar"><div><span class="section-kicker">SHOP EASY OPERATIONS</span><h1 id="admin-title">Dashboard overview</h1></div><div class="admin-topbar-user"><span id="admin-user-name">Administrator</span><a href="#home" data-navigate="home">View store</a></div></header>
+          <div class="admin-content">
+            <section class="admin-view" data-admin-panel="overview">
+              <div class="admin-metrics">
+                <article><span>Total visitors</span><strong id="metric-visitors">—</strong><small>Page views recorded</small></article>
+                <article><span>Registered users</span><strong id="metric-users">—</strong><small>Customer accounts</small></article>
+                <article><span>Active visitors</span><strong id="metric-active">—</strong><small>Seen in last 5 minutes</small></article>
+                <article><span>Products</span><strong id="metric-products">—</strong><small>Active catalog</small></article>
+                <article><span>Total orders</span><strong id="metric-orders">—</strong><small>All order statuses</small></article>
+                <article><span>Pending orders</span><strong id="metric-pending">—</strong><small>Awaiting confirmation</small></article>
+                <article><span>Confirmed</span><strong id="metric-confirmed">—</strong><small>Confirmed orders</small></article>
+                <article><span>Shipped</span><strong id="metric-shipped">—</strong><small>In transit</small></article>
+                <article><span>Delivered</span><strong id="metric-delivered">—</strong><small>Delivered orders</small></article>
+                <article><span>Cancelled</span><strong id="metric-cancelled">—</strong><small>Cancelled orders</small></article>
+                <article><span>Verified revenue</span><strong id="metric-revenue">—</strong><small>Paid and verified only</small></article>
+              </div>
+              <div class="admin-grid"><section class="admin-panel"><div class="dashboard-panel-heading"><h2>Sales · last 30 days</h2><span>Verified payments only</span></div><div id="sales-chart" class="sales-chart" aria-label="Sales by day"></div></section><section class="admin-panel"><div class="dashboard-panel-heading"><h2>Visitor activity · last 30 days</h2><span>Anonymous page views</span></div><div id="visitor-chart" class="sales-chart" aria-label="Visitors by day"></div></section></div>
+              <section class="admin-panel"><div class="dashboard-panel-heading"><h2>Recent orders</h2><button type="button" data-admin-jump="orders">View all</button></div><div id="admin-recent-orders"></div></section>
+            </section>
+            <section class="admin-view" data-admin-panel="analytics" hidden>
+              <div class="admin-kpis"><article><span>Visitors today</span><strong id="analytics-today">—</strong></article><article><span>Visitors this week</span><strong id="analytics-week">—</strong></article><article><span>Visitors this month</span><strong id="analytics-month">—</strong></article><article><span>Unique visitors overall</span><strong id="analytics-unique">—</strong></article><article><span>Returning visitors</span><strong id="analytics-returning">—</strong></article><article><span>Completed orders</span><strong id="analytics-completed">—</strong></article><article><span>Average order value</span><strong id="analytics-aov">—</strong></article></div>
+              <div class="admin-grid"><section class="admin-panel"><h2>Weekly visitors · 12 weeks</h2><div id="visitor-week-chart" class="sales-chart"></div></section><section class="admin-panel"><h2>Monthly visitors · 12 months</h2><div id="visitor-month-chart" class="sales-chart"></div></section></div>
+              <div class="admin-grid"><section class="admin-panel"><h2>Weekly sales · 12 weeks</h2><div id="sales-week-chart" class="sales-chart"></div></section><section class="admin-panel"><h2>Monthly sales · 12 months</h2><div id="sales-month-chart" class="sales-chart"></div></section></div>
+              <div class="admin-grid"><section class="admin-panel"><h2>Most visited pages</h2><div id="top-pages"></div></section><section class="admin-panel"><h2>Best-selling products</h2><div id="best-sellers"></div></section></div>
+              <div class="admin-grid"><section class="admin-panel"><h2>Popular categories</h2><div id="popular-categories"></div></section><section class="admin-panel"><h2>Yearly sales · 5 years</h2><div id="yearly-sales-chart" class="sales-chart"></div><div id="yearly-sales"></div></section></div>
+              <p class="backend-note">Analytics use anonymous first-party visitor IDs. Registered users are counted separately from visitors. Visitors are not fingerprinted and no IP addresses or personal details are stored for analytics.</p>
+            </section>
+            <section class="admin-view" data-admin-panel="customers" hidden><section class="admin-panel"><div class="admin-toolbar"><h2>Customers</h2><div><input id="customer-search" type="search" placeholder="Search name, email or phone"><select id="customer-filter"><option value="all">All accounts</option><option value="active">Active</option><option value="inactive">Inactive</option></select></div></div><div id="admin-customers"></div></section></section>
+            <section class="admin-view" data-admin-panel="orders" hidden><section class="admin-panel"><div class="admin-toolbar"><h2>Orders</h2><div><input id="order-search" type="search" placeholder="Search order or customer"><select id="order-filter"><option value="all">All statuses</option><option>pending</option><option>confirmed</option><option>processing</option><option>shipped</option><option>delivered</option><option>cancelled</option><option>returned</option></select></div></div><div id="admin-orders"></div></section></section>
+            <section class="admin-view" data-admin-panel="payments" hidden><section class="admin-panel"><div class="dashboard-panel-heading"><h2>Payments</h2><span>Read-only until a provider verifies payment</span></div><div id="admin-payments"></div><p class="backend-note">Payments are never marked paid from this dashboard. Connect a payment provider and verified webhook before enabling online payment methods.</p></section></section>
+            <section class="admin-view" data-admin-panel="products" hidden><section class="admin-panel"><div class="dashboard-panel-heading"><h2>Product management</h2><span>Database-backed catalog</span></div><form id="admin-product-form" class="admin-product-form"><input name="productId" type="hidden"><label>Product name<input name="name" required minlength="2" maxlength="150"></label><label>Category<select name="category" required></select></label><label>Price<input name="price" type="number" min="0.01" step="0.01" required></label><label>Discount / compare-at price<input name="compareAt" type="number" min="0" step="0.01"></label><label>Stock quantity<input name="stock" type="number" min="0" step="1" required value="0"></label><label>Existing image<select name="existingImage"><option value="assets/images/watch.jpg">Smart watch</option><option value="assets/images/earbuds.jpg">Earbuds</option><option value="assets/images/backpack.jpg">Backpack</option><option value="assets/images/camera.jpg">Camera</option><option value="assets/images/plant.jpg">Plant</option></select><input name="imageFile" type="file" accept="image/jpeg,image/png,image/webp"><input name="image" type="hidden"><small class="product-image-current">Or upload JPEG, PNG, or WebP (max 3 MB).</small></label><label class="admin-featured-option"><input name="featured" type="checkbox"> Featured product</label><label class="admin-product-description">Description<textarea name="description" rows="3" maxlength="2000"></textarea></label><button class="button button-primary" type="submit">Save product</button><button class="button button-secondary admin-cancel-edit" type="button" hidden>Cancel edit</button></form><div id="admin-product-list"></div></section></section>
+            <section class="admin-view" data-admin-panel="categories" hidden><section class="admin-panel"><h2>Categories</h2><form id="admin-category-form" class="admin-toolbar"><label>New category<input name="name" required minlength="2" maxlength="60" placeholder="Category name"></label><button class="button button-primary" type="submit">Add category</button></form><div id="admin-categories"></div></section></section>
+            <section class="admin-view" data-admin-panel="inventory" hidden><section class="admin-panel"><div class="dashboard-panel-heading"><h2>Inventory</h2><span>Update stock in Products</span></div><div id="admin-inventory"></div></section></section>
+            <section class="admin-view" data-admin-panel="notifications" hidden><section class="admin-panel"><h2>Notification history</h2><div id="admin-notifications"></div></section></section>
+            <section class="admin-view" data-admin-panel="settings" hidden><section class="admin-panel"><h2>Settings &amp; integrations</h2><p>Administrator passwords are salted and hashed on the server. Sessions use HttpOnly SameSite cookies and expire after 8 hours.</p><p>Payment capture/refunds, email delivery, SMS, tax and shipping calculations, and deployment TLS require external provider configuration.</p><button type="button" class="button button-secondary" data-admin-logout>Sign out</button></section></section>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <dialog id="customer-detail-dialog" class="admin-modal"><div class="admin-modal-heading"><h2>Customer profile</h2><button class="admin-action-button" type="button" data-customer-detail-close>Close</button></div><div id="customer-detail-content"></div></dialog>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="page-width footer-main">
+      <div class="footer-about"><a class="brand footer-brand" href="#home"><span class="brand-mark"><svg aria-hidden="true"><use href="assets/icons/icons.svg#bag"></use></svg></span><span>Shop<span>Easy</span></span></a><p>Making everyday shopping a little easier — and a lot more delightful.</p><div class="social-links"><a href="mailto:hello@shopeasy.example" aria-label="Email ShopEasy"><svg aria-hidden="true"><use href="assets/icons/icons.svg#mail"></use></svg></a><a href="#contact" aria-label="ShopEasy on Instagram"><svg aria-hidden="true"><use href="assets/icons/icons.svg#instagram"></use></svg></a><a href="#contact" aria-label="ShopEasy on Facebook"><svg aria-hidden="true"><use href="assets/icons/icons.svg#facebook"></use></svg></a></div></div>
+      <div class="footer-column"><b>Explore</b><a href="#products">Shop all</a><a href="#categories">Categories</a><a href="#deals">Latest deals</a><a href="#cart" data-navigate="cart">Shopping cart</a><a href="#wishlist" data-navigate="wishlist">Wishlist</a></div>
+      <div class="footer-column"><b>We're here</b><a href="mailto:hello@shopeasy.example">Contact us</a><a href="#about">Our story</a><a href="mailto:support@shopeasy.example">Customer support</a><a href="#dashboard" data-navigate="dashboard">My account</a><a href="#admin-login" data-navigate="admin-login">Admin sign in</a></div>
+      <div class="footer-column"><b>Good to know</b><a href="#contact">Shipping &amp; returns</a><a href="#contact">Privacy policy</a><a href="#contact">Terms of service</a></div>
+    </div>
+    <div class="footer-bottom"><div class="page-width"><span>© <span id="current-year"></span> ShopEasy. Frontend preview.</span><span>No payments processed <svg aria-hidden="true"><use href="assets/icons/icons.svg#shield"></use></svg></span></div></div>
+  </footer>
+
+  <div class="drawer-backdrop" hidden></div>
+  <aside class="side-drawer" aria-label="Shopping cart" aria-hidden="true" inert>
+    <div class="drawer-header"><div><span class="section-kicker">YOUR SHOPPING BAG</span><h2 class="drawer-title">Your cart <span class="drawer-item-count">(0)</span></h2></div><button class="icon-button drawer-close" type="button" aria-label="Close cart"><svg aria-hidden="true"><use href="assets/icons/icons.svg#close"></use></svg></button></div>
+    <div class="drawer-body"></div>
+    <div class="drawer-page-actions"><button class="button button-secondary drawer-cart-page-button" type="button" data-navigate="cart">View full cart</button><button class="button button-secondary drawer-wishlist-page-button" type="button" data-navigate="wishlist" hidden>View full wishlist</button></div>
+    <div class="drawer-footer"><div class="shipping-note"></div><div class="drawer-subtotal"><span>Subtotal</span><strong>$0.00</strong></div><p>Shipping and taxes calculated at checkout.</p><button class="button button-primary checkout-button" type="button">Continue to checkout <svg aria-hidden="true"><use href="assets/icons/icons.svg#arrow-right"></use></svg></button></div>
+  </aside>
+  <div class="dialog-backdrop" hidden></div>
+  <section class="account-dialog" id="account" role="dialog" aria-modal="true" aria-labelledby="account-title" aria-hidden="true" inert>
+    <button class="icon-button dialog-close" type="button" aria-label="Close account dialog"><svg aria-hidden="true"><use href="assets/icons/icons.svg#close"></use></svg></button>
+    <span class="brand-mark dialog-brand"><svg aria-hidden="true"><use href="assets/icons/icons.svg#bag"></use></svg></span><span class="section-kicker">GOOD TO SEE YOU</span><h2 id="account-title">Welcome to ShopEasy</h2><p>Sign in to keep track of your orders and favorite finds.</p>
+    <div class="account-tabs" role="tablist" aria-label="Account options">
+      <button type="button" class="account-tab active" role="tab" aria-selected="true" data-account-view="signin">Sign in</button>
+      <button type="button" class="account-tab" role="tab" aria-selected="false" data-account-view="register">Register</button>
+      <button type="button" class="account-tab" role="tab" aria-selected="false" data-account-view="profile">Profile</button>
+      <button type="button" class="account-tab" role="tab" aria-selected="false" data-account-view="orders">Orders</button>
+    </div>
+    <form class="account-form" data-account-panel="signin"><label for="account-email">Email address</label><input id="account-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required><label for="account-password">Password <button class="password-toggle" type="button" data-toggle-password="account-password">Show</button></label><input id="account-password" name="password" type="password" autocomplete="current-password" required minlength="10"><button class="button button-primary" type="submit">Sign in <svg aria-hidden="true"><use href="assets/icons/icons.svg#arrow-right"></use></svg></button><button class="forgot-password" type="button">Forgot password?</button><p class="form-feedback" aria-live="polite"></p></form>
+    <form class="account-form" data-account-panel="register" hidden><label for="register-name">Your name</label><input id="register-name" name="name" type="text" autocomplete="name" required minlength="2"><label for="register-email">Email address</label><input id="register-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required><label for="register-password">Password <button class="password-toggle" type="button" data-toggle-password="register-password">Show</button></label><input id="register-password" name="password" type="password" placeholder="At least 10 characters" autocomplete="new-password" required minlength="10"><button class="button button-primary" type="submit">Create account</button><p class="form-feedback" aria-live="polite"></p></form>
+    <div class="account-panel" data-account-panel="profile" hidden><b>Your profile</b><p>Profile details are available after account authentication is connected to a backend.</p></div>
+    <div class="account-panel" data-account-panel="orders" hidden><b>Your orders</b><p>Order history requires a connected account and order-management backend. This demo does not place or track real orders.</p></div>
+    <a class="account-dashboard-link" href="#dashboard" data-navigate="dashboard">Open the local dashboard preview</a>
+  </section>
+  <section class="product-dialog" role="dialog" aria-modal="true" aria-labelledby="product-dialog-title" aria-hidden="true" inert>
+    <button class="icon-button product-dialog-close" type="button" aria-label="Close product details"><svg aria-hidden="true"><use href="assets/icons/icons.svg#close"></use></svg></button>
+    <img class="product-dialog-image" src="assets/images/watch.jpg" alt="Smart watch product preview">
+    <div class="product-dialog-info"><span class="section-kicker product-dialog-category"></span><h2 id="product-dialog-title"></h2><p class="product-dialog-description"></p><div class="product-dialog-price"></div><button class="button button-primary product-dialog-add" type="button">Add to cart <svg aria-hidden="true"><use href="assets/icons/icons.svg#cart"></use></svg></button><button class="product-dialog-full-details" type="button">Open full product page</button></div>
+  </section>
+  <button class="back-to-top" type="button" aria-label="Back to top" title="Back to top"><svg aria-hidden="true"><use href="assets/icons/icons.svg#arrow-right"></use></svg></button>
+  <div class="toast-message" role="status" aria-live="polite"></div>
+</body>
+</html>
